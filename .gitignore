@@ -2,3 +2,5 @@ node_modules/
 .wrangler/
 .env
 __pycache__/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
